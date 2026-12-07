@@ -2,7 +2,7 @@
 
 QuickSlicer is free to download and use on macOS. It turns existing screen recordings into screenshots, finds distinct screens automatically, and stitches scrolling footage into long screenshots. Refine the selection on a timeline, then save the screenshots, copy them to the clipboard, or paste them into Figma.
 
-**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.62](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.62)
+**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.63](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.63)
 
 ## Extract screenshots from a screen recording and paste them into Figma
 
@@ -16,11 +16,11 @@ For example, turn an MP4 or MOV recording of a product walkthrough into a set of
 
 - Open or drop one or several videos and automatically capture distinct screens. Adjust scan settings or add and remove keyframes on the timeline.
 - Keep recent videos in a sidebar, resume the last opened video, and reuse locally cached analysis. Both sidebars remember whether you left them open or hidden when opening videos or batches. Sidebar transitions have no opening animation. Analysis continues when you switch videos. Stop a video's analysis from its ellipsis menu and keep the screenshots collected so far.
-- The default timeline shows up to seven timecodes, adapting to the available width. Zoom with a pinch gesture or the zoom slider. Keyframe actions snap to visible markers, and the playback cursor stays aligned with its timecode while scrolling.
+- A compact timeline shows the current timecode above the track, with a glass Add/Remove control on the keyframe lane. Zoom with a pinch gesture or the zoom slider. The cursor moves smoothly and snaps to visible keyframes; its small idle dot appears only over empty track space. Playback keeps the cursor centered in its timecode bubble until the timeline reaches its end.
 - Stitch scrolling footage into a long screenshot. Overlapping scroll segments can be joined into one screenshot. The gallery shows the start and end times of each stitch.
 - Select a range with Shift-click or individual screenshots with Command-click. In multiselect mode, click cards to add them without clearing earlier selections. Drag from gallery gaps, the video scene or timeline free space to select frames; selected items update without a visible selection rectangle. Click empty space once to clear the selection and leave multiselect. Export the checked cards to ZIP, clipboard, Figma or AirDrop.
 - Delete selected screenshots with Backspace or the trash button beside multiselect in the screenshot sidebar. Deleting the final screenshot exits multiselect; undo restores the batch. Playback remains independent of screenshot selection.
-- Start dragging a selection rectangle in the free area below the video or around the timeline to enter multiselect automatically and select keyframes without moving playback; hold Command or Shift to add to your selection. Dragging a marker to stitch shakes the markers instead: exit multiselect to stitch. Ruler, wheel and keyboard scrubbing keep your checks intact.
+- Start dragging a selection rectangle in the free area below the video or around the timeline to enter multiselect automatically and select keyframes without moving playback; hold Command or Shift to add to your selection. Dragging a marker to stitch shakes the markers instead: exit multiselect to stitch. Timeline, wheel and keyboard scrubbing keep your checks intact.
 - See exactly how many screenshots will be exported in the Export menu, with a localized count above Copy to clipboard.
 - Drag a screenshot or a checked group out of the gallery as individual, full-resolution image files. The files use your export format, with PNG as the default. If you release while the files are being prepared, drag the same screenshots again when the files are ready.
 - Right-click a screenshot to save that card or copy it to Figma. With multiple cards checked, the menu acts on the checked group.
