@@ -2,7 +2,7 @@
 
 QuickSlicer is free to download and use on macOS. It turns existing screen recordings into screenshots, finds distinct screens automatically, and stitches scrolling footage into long screenshots. Refine the selection on a timeline, then save the screenshots, copy them to the clipboard, or paste them into Figma.
 
-**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.61](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.61)
+**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.62](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.62)
 
 ## Extract screenshots from a screen recording and paste them into Figma
 
@@ -16,7 +16,7 @@ For example, turn an MP4 or MOV recording of a product walkthrough into a set of
 
 - Open or drop one or several videos and automatically capture distinct screens. Adjust scan settings or add and remove keyframes on the timeline.
 - Keep recent videos in a sidebar, resume the last opened video, and reuse locally cached analysis. Both sidebars remember whether you left them open or hidden when opening videos or batches. Sidebar transitions have no opening animation. Analysis continues when you switch videos. Stop a video's analysis from its ellipsis menu and keep the screenshots collected so far.
-- Zoom the timeline with a pinch gesture or its zoom slider. Keyframe actions snap to visible markers, and the playback cursor stays aligned with its timecode while scrolling.
+- The default timeline shows up to seven timecodes, adapting to the available width. Zoom with a pinch gesture or the zoom slider. Keyframe actions snap to visible markers, and the playback cursor stays aligned with its timecode while scrolling.
 - Stitch scrolling footage into a long screenshot. Overlapping scroll segments can be joined into one screenshot. The gallery shows the start and end times of each stitch.
 - Select a range with Shift-click or individual screenshots with Command-click. In multiselect mode, click cards to add them without clearing earlier selections. Drag from gallery gaps, the video scene or timeline free space to select frames; selected items update without a visible selection rectangle. Click empty space once to clear the selection and leave multiselect. Export the checked cards to ZIP, clipboard, Figma or AirDrop.
 - Delete selected screenshots with Backspace or the trash button beside multiselect in the screenshot sidebar. Deleting the final screenshot exits multiselect; undo restores the batch. Playback remains independent of screenshot selection.
